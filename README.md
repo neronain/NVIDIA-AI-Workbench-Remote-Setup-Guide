@@ -8,7 +8,7 @@
 
 ## ภาพรวม
 
-![NVIDIA AI Workbench Remote Setup](assets/nvidia-ai-workbench-remote-setup.png)
+![NVIDIA AI Workbench Remote Setup](nvidia-ai-workbench-remote-setup.png)
 
 NVIDIA AI Workbench ช่วยให้เราสามารถจัดการ AI projects, container runtime, Git workflow, JupyterLab และ remote GPU ได้จาก workflow เดียว โดยสามารถทำงานได้ทั้งบน local machine และ remote machine
 
