@@ -787,3 +787,6 @@ NVIDIA AI Workbench Troubleshooting
 This guide is provided for educational and operational reference.
 
 You may adapt it for your own internal or public documentation.
+
+จาก [neronain](https://github.com/neronain)
+
